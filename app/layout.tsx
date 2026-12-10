@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { Caveat, Epilogue, Geist_Mono, Lora } from "next/font/google";
 import "./globals.css";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
 import { OrderProvider } from "@/components/providers/OrderProvider";
 
 // Editorial serif for headlines, brand wordmark, and story quotes
@@ -40,7 +38,7 @@ export const metadata: Metadata = {
 
 /**
  * Root layout providing the Musafir Cafe design-system font variables,
- * shared cart/order drawer context, sticky Navbar, and editorial Footer.
+ * paper-grain canvas, and shared cart/order drawer context.
  */
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -51,9 +49,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-light-surface text-light-on-surface font-body selection:bg-light-secondary-container selection:text-light-on-surface">
         <OrderProvider>
           <div className="min-h-screen flex flex-col paper-grain">
-            <Navbar />
             {children}
-            <Footer />
           </div>
         </OrderProvider>
       </body>
