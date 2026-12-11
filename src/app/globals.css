@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #994525;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #B85D3B;
+  --color-on-primary-container: #100200;
+
+  --color-secondary: #745948;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #FDD8C3;
+  --color-on-secondary-container: #785D4C;
+
+  --color-tertiary: #5B604D;
+  --color-on-tertiary: #FFFFFF;
+  --color-tertiary-container: #747965;
+  --color-on-tertiary-container: #FFFFFF;
+
+  --color-background: #FFF8F5;
+  --color-on-background: #24190F;
+  --color-surface: #FFF8F5;
+  --color-surface-dim: #EBD6C5;
+  --color-surface-bright: #FFF8F5;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #FFF1E7;
+  --color-surface-container: #FFEADA;
+  --color-surface-container-high: #FAE4D3;
+  --color-surface-container-highest: #F4DFCD;
+  --color-on-surface: #24190F;
+  --color-surface-variant: #F8DDD4;
+  --color-on-surface-variant: #55433C;
+
+  --color-outline: #88726B;
+  --color-outline-variant: #DBC1B9;
+  --color-inverse-surface: #3A2E23;
+  --color-inverse-on-surface: #FFEEE0;
+  --color-inverse-primary: #FFB59B;
+
+  --font-display: var(--font-lora), Georgia, serif;
+  --font-headline: var(--font-lora), Georgia, serif;
+  --font-title: var(--font-epilogue), system-ui, sans-serif;
+  --font-body: var(--font-epilogue), system-ui, sans-serif;
+  --font-label: var(--font-epilogue), system-ui, sans-serif;
+  --font-script: var(--font-caveat), cursive;
+  --font-sans: var(--font-epilogue), system-ui, sans-serif;
+
+  --radius-sm: 6px;
+  --radius-DEFAULT: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 64px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 600;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 600;
+
+  --text-display-md: 44px;
+  --text-display-md--line-height: 52px;
+  --text-display-md--letter-spacing: -0.25px;
+  --text-display-md--font-weight: 500;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.15px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 36px;
+  --text-headline-md--font-weight: 500;
+
+  --text-headline-sm: 22px;
+  --text-headline-sm--line-height: 30px;
+  --text-headline-sm--font-weight: 500;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0.15px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 14px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--letter-spacing: 0.25px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.25px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.5px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.5px;
+  --text-label-sm--font-weight: 500;
+
+  --text-script-lg: 26px;
+  --text-script-lg--line-height: 32px;
+  --text-script-lg--font-weight: 500;
+
+  --text-script-md: 20px;
+  --text-script-md--line-height: 26px;
+  --text-script-md--font-weight: 500;
+}
+
+.paper-grain {
+  background-image: radial-gradient(rgba(36, 25, 15, 0.03) 1px, transparent 0);
+  background-size: 24px 24px;
+}

@@ -1,21 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  experimental: {
-    agentFeedback: true,
-  },
+  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
-  images: {
-    // Allow hosted photography assets used across the Musafir Cafe editorial sections.
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "lh3.googleusercontent.com",
-        pathname: "/aida/**",
-      },
-    ],
-  },
+  reactCompiler: true,
   turbopack: {
     rules: {
       "*.css": {
